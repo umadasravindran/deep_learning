@@ -1,0 +1,29 @@
+[CNN_CLASSIFICATION]
+
+input_file = data/dataset.csv
+model_dir = output
+misc_label = MISCELLANEOUS
+misc_ratio = 1
+split_type = random
+epochs = 15
+batch_size = 32
+max_len = 30000
+random_state = 42
+validation_split = 0.2
+learning_rate = 0.0005
+loss_function = categorical_crossentropy
+activation_function = softmax
+hl_activation_function = relu
+optimizer = adam
+drop_rate = 0.5
+embedding_dim = 32
+num_filters = 32
+filter_sizes = 4,5
+padding = valid
+strides = 1,1
+handle_imbalance = False
+
+[PREPROCESSING]
+lowercase_sentences = True
+dynamic_max_length = True
+sentence_segregation= False
