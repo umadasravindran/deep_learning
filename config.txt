@@ -1,13 +1,13 @@
 [CNN_CLASSIFICATION]
 
 input_file = data/dataset.csv
-model_dir = output
+model_dir = output/cnn_model
 misc_label = MISCELLANEOUS
 misc_ratio = 1
 split_type = random
-epochs = 15
+epochs = 12
 batch_size = 32
-max_len = 30000
+max_len = 400
 random_state = 42
 validation_split = 0.2
 learning_rate = 0.0005
